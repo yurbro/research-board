@@ -47,7 +47,7 @@
 
   .lock { position:absolute; right:0; top:64px; }
   .stats { display:grid; grid-template-columns:repeat(4,1fr); margin-top:40px; border-top:1px solid var(--fg); }
-  .stat { text-align:left; padding:20px 20px 18px; border:0; border-right:1px solid var(--line); background:none; color:inherit; }
+  .stat { display:flex; flex-direction:column; justify-content:flex-start; align-items:flex-start; text-align:left; padding:20px 20px 18px; border:0; border-right:1px solid var(--line); background:none; color:inherit; }
   .stat:first-child { padding-left:0; } .stat:last-child { border-right:0; }
   .stat .n { display:block; font-family:var(--serif); font-size:44px; font-weight:500; line-height:1.1; font-variant-numeric:tabular-nums; }
   .stat .l { display:block; font-size:14px; margin-top:4px; } .stat .s { display:block; font-size:12px; color:var(--muted); }
@@ -360,7 +360,7 @@ function vTopics() {
   if (F.why !== "全部" && !w[F.why]) F.why = "全部";
   $("view").innerHTML = `<div class="filters"><span class="lbl">状态</span>${chips("state", ["全部", ...["在做","写成稿件","暂停","已归档"].filter(k => g[k])], g)}<span class="brk"></span>
     ${Object.keys(w).length ? `<span class="lbl">停下原因</span>${chips("why", ["全部", ...Object.keys(w).sort((a,b) => w[b]-w[a])], w)}<span class="brk"></span>` : ""}
-    <input type="search" id="q" placeholder="搜索编号、名字、问题、结果　（按 / 快速搜索）" value="${esc(F.q)}" aria-label="搜索选题"></div><div class="count" id="cnt" role="status"></div><div class="rows" id="list"></div>`;
+    <input type="search" id="q" placeholder="搜索编号、名字、问题、结果${matchMedia("(hover:hover)").matches ? "　（按 / 快速搜索）" : ""}" value="${esc(F.q)}" aria-label="搜索选题"></div><div class="count" id="cnt" role="status"></div><div class="rows" id="list"></div>`;
   const list = () => {
     const ts = base.filter(t => (F.why === "全部" || t.why === F.why) && hit(t.id, t.name, t.old, t.q, t.key, t.why, t.ms)).reverse();
     $("cnt").textContent = `${ts.length} 个，新的在前`;
@@ -383,9 +383,9 @@ function vData() {
   list(); wire(list);
 }
 function vFlow() {
-  const n = i => D.topics.filter(t => t.ms || t.step >= i).length, reach = D.steps.map((_, i) => i < 5 ? n(i + 1) : D.manuscripts.filter(m => m.step >= i + 1).length);
-  $("view").innerHTML = `<div class="h2sub">每个选题按这八步走，过不了关就停。右边的条是走到这一步的数目，前五步数选题，后三步数稿件。</div>
-    <ol class="flow">${D.steps.map((s, i) => `<li><b>${i+1}. ${esc(s)}</b><span>${esc(D.gates[i][0])}</span><span class="sub">${esc(D.gates[i][1])}</span><span class="bar"><i style="width:${150 * reach[i] / reach[0]}px"></i>${reach[i]}</span></li>`).join("")}</ol>
+  const reach = D.reach;
+  $("view").innerHTML = `<div class="h2sub">每个选题按这八步走，过不了关就停。条形是走到这一步的选题数。</div>
+    <ol class="flow">${D.steps.map((s, i) => `<li><b>${i+1}. ${esc(s)}</b><span>${esc(D.gates[i][0])}</span><span class="sub">${esc(D.gates[i][1])}</span><span class="bar">${reach[i] ? `<i style="width:${150 * reach[i] / reach[0]}px"></i>` : ""}${reach[i]}</span></li>`).join("")}</ol>
     <h2>还开着的 PR</h2><div class="h2sub">都在私有仓库里，合并由你决定。</div>
     <table class="tab">${D.prs.map(p => `<tr><td>${A("#" + p.n, p.url)}</td><td>${esc(p.title)}</td><td class="d">${p.draft ? "草稿" : "等合并"}</td><td class="d">${esc(md(p.created))}</td></tr>`).join("")}</table>`;
 }
