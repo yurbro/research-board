@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
-<title>研究进度</title>
+<title>顶峰见 See You at the Top</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preload" href="trail.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:Trail;src:url(trail.woff2) format("woff2");font-display:swap}
@@ -33,6 +33,7 @@ h1,h2,h3,.disp{font-family:var(--disp);font-weight:400;line-height:1.1;margin:0;
 #sun span{position:absolute;top:50px;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .hero::before{content:"";position:absolute;z-index:0;left:58%;top:9%;width:150px;height:2px;border-radius:2px;background:linear-gradient(90deg,#fff,transparent);opacity:0;transform:rotate(-24deg);animation:met 11s 4s linear infinite;filter:opacity(var(--stars,0))}@keyframes met{0%{transform:rotate(-24deg) translateX(120px);opacity:0}1%{opacity:.95}5%{transform:rotate(-24deg) translateX(-330px);opacity:0}100%{transform:rotate(-24deg) translateX(-330px);opacity:0}}
 #arc{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.brand{position:absolute;z-index:5;left:max(5vw,18px);top:24px;margin:0;font-family:var(--disp);font-size:28px;line-height:1.1;display:flex;align-items:baseline;gap:12px;pointer-events:none}.brand span{font-size:19px;opacity:.9}.gate .top{font-family:var(--disp);font-size:clamp(24px,2.6vw,34px);line-height:1.1;margin:8px 0 0}
 .tools{position:absolute;right:max(5vw,18px);top:18px;z-index:5;display:flex;gap:18px;font-size:15px}.tools button{min-height:44px}.tools button:hover{text-decoration:underline;text-underline-offset:4px}
 .say{position:absolute;z-index:3;left:max(5vw,18px);top:25%;width:min(480px,42vw);pointer-events:none}.say>*{pointer-events:auto}
 .say p{margin:0}.say .hi{font-size:17px;margin-bottom:12px}
@@ -116,14 +117,14 @@ input[type=search]{height:44px;border:2px solid var(--line);border-radius:4px;ba
 /* 收尾 */
 .ridge{margin-top:56px;margin-bottom:calc(-1*clamp(56px,8vw,112px))}.ridge{margin-inline:calc(-1*max(5vw,18px))}.ridge p{max-width:calc(1280px + 2*max(5vw,18px));margin:0 auto 4px;padding-inline:max(5vw,18px);font-size:15px;color:#c9e0ea}#range{display:block;touch-action:pan-y}
 .end{position:relative;background:var(--band);color:#fff;overflow:hidden}.end .rows{display:grid;grid-template-columns:1.2fr 1fr;gap:40px 6vw}.end h2{max-width:11em}.end a{color:#fff}.end ul{list-style:none;padding:0;margin:14px 0 0}.end li{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.22);font-size:15px;display:grid;grid-template-columns:52px 1fr auto;gap:12px}.end li span{color:#c9e0ea}.end small{display:block;font-size:14px;color:#c9e0ea;margin-top:28px;max-width:46em}
-.end .go{margin-top:24px}
+.end .go{margin-top:24px}.bye{font-family:var(--disp);font-size:clamp(44px,5.4vw,76px);line-height:1;margin:56px 0 0}.bye span{display:block;font-size:.42em;margin-top:12px;color:#ffcb05}
 dialog{border:0;padding:0;width:min(900px,calc(100vw - 28px));max-height:90vh;background:var(--card);color:var(--ink);border-radius:6px}dialog::backdrop{background:rgba(3,20,28,.66)}.dl{padding:30px 34px}.dl h2{font-size:38px}.dl h3{font-size:22px;margin:28px 0 6px}.dl .r{display:grid;grid-template-columns:8.5em 5.2em 1fr auto;gap:4px 14px;padding:9px 0;border-top:1px solid var(--line);font-size:15px}.dl .r span{color:var(--mut);font-variant-numeric:tabular-nums}.dl .t{grid-template-columns:5.2em 1fr}.x{position:sticky;top:12px;float:right;margin:12px;background:var(--ink);color:var(--bg);height:44px;padding:0 18px;border-radius:4px}
 #fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
 .fade{animation:fade .8s both}@keyframes fade{from{opacity:0}}
 @media(max-width:980px){.stones{grid-template-columns:1fr}#one{position:static}.posts{grid-template-columns:1fr}.nums{grid-template-columns:1fr 1fr}.what,.end .rows{grid-template-columns:1fr}}
 @media(max-width:700px){
  .hero{min-height:660px}.say{top:92px;width:auto;right:18px}.say h1{font-size:42px}.say .hi{margin-bottom:6px}.say .due{margin-top:10px;font-size:16px}.say .due b{font-size:32px}.say .sum{font-size:14px;margin-top:4px}
- .gate{top:15%}.tools{top:6px;gap:14px}.lab.m{font-size:16px;padding:6px 9px 7px;min-height:30px}.lab.m small{display:none}.lab.c b{font-size:15px}.lab.c{font-size:13px}
+ .gate{top:15%}.brand{top:15px;font-size:24px}.brand span{display:none}.tools{top:6px;gap:14px}.lab.m{font-size:16px;padding:6px 9px 7px;min-height:30px}.lab.m small{display:none}.lab.c b{font-size:15px}.lab.c{font-size:13px}
  .play{grid-template-columns:auto 1fr;gap:10px 12px;bottom:12px}.now{grid-column:1/3;grid-row:1;display:flex;gap:10px;align-items:baseline;min-width:0;font-size:13px}.now b{font-size:21px;white-space:nowrap}.bars{height:46px;gap:1px}
  #web text{font-size:15px}.num #bs text{font-size:24px}.nums{grid-template-columns:1fr}.num.wide{grid-column:auto;grid-row:auto}.ds{grid-template-columns:1fr}.tr{grid-template-columns:44px 1fr}.tr>:nth-child(n+3){grid-column:2}.dl{padding:20px 18px}.dl .r{grid-template-columns:1fr auto}.dl .r>:nth-child(3){grid-column:1/3;grid-row:2}.dl .t{grid-template-columns:5em 1fr}.dl .t>*{grid-column:auto!important;grid-row:auto!important}
  .sign>span{padding:13px 40px 14px 16px}.sign em{grid-row:1}.sign u{grid-column:1/3}.gate input:not([hidden]){min-width:0}.end li{grid-template-columns:46px 1fr}.end li span{grid-column:2}
@@ -132,7 +133,7 @@ dialog{border:0;padding:0;width:min(900px,calc(100vw - 28px));max-height:90vh;ba
 </style>
 </head>
 <body>
-<section class="hero" id="hero" aria-label="研究进度山景">
+<section class="hero" id="hero" aria-label="顶峰见，研究进度山景">
   <svg id="stars" aria-hidden="true"></svg>
   <svg id="arc" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="1 9" stroke-linecap="round" opacity=".55"/></svg>
   <canvas id="mt" aria-hidden="true"></canvas>
@@ -142,7 +143,8 @@ dialog{border:0;padding:0;width:min(900px,calc(100vw - 28px));max-height:90vh;ba
   <div id="tip" hidden></div>
 
   <main class="gate" id="gate" hidden>
-    <h1>研究进度</h1>
+    <h1>顶峰见</h1>
+    <p class="top" lang="en">See You at the Top</p>
     <form id="unlock">
       <input type="text" name="username" value="research-board" autocomplete="username" hidden>
       <input type="password" id="pw" name="password" autocomplete="current-password" placeholder="密码" aria-label="密码" required>
@@ -523,7 +525,7 @@ let labs = [], camps = [], overs = 0;
 function makeLabels() {
   $("labs").innerHTML = ""; $("leads").innerHTML = "";
   labs = D.manuscripts.map(m => { const n = D.topics.findIndex(t => t.ms === m.id), b = document.createElement("button"), l = document.createElementNS("http://www.w3.org/2000/svg", "line"); b.className = "lab m " + m.state; b.innerHTML = `${esc(m.name)}<small>${esc(D.states[m.state])}</small>`; b.onclick = () => { showMs(m.id); $("ms").scrollIntoView(); }; b.onpointerenter = () => { mt.st.hov = n; }; b.onpointerleave = () => { mt.st.hov = -1; }; l.setAttribute("class", m.state); $("labs").append(b); $("leads").append(l); return {n, b, l, w: 0}; });
-  camps = D.steps.map((s, i) => { const d = document.createElement(i === 7 ? "button" : "div"); d.className = "lab c"; if (i === 7) d.onclick = () => fireworks(true); d.innerHTML = `<b>${esc(i === 7 ? "山顶" : s)}</b>${D.reach[i]}`; if (i === 7) d.title = "预演一次登顶"; const l = document.createElementNS("http://www.w3.org/2000/svg", "path"); l.setAttribute("class", "c"); $("leads").append(l); $("labs").append(d); return {i: i + 1, d, l}; });
+  camps = D.steps.map((s, i) => { const d = document.createElement(i === 7 ? "button" : "div"); d.className = "lab c"; if (i === 7) d.onclick = () => fireworks(true); d.innerHTML = `<b>${esc(i === 7 ? "顶峰" : s)}</b>${D.reach[i]}`; if (i === 7) d.title = "预演一次登顶"; const l = document.createElementNS("http://www.w3.org/2000/svg", "path"); l.setAttribute("class", "c"); $("leads").append(l); $("labs").append(d); return {i: i + 1, d, l}; });
   labs.forEach(o => o.w = o.b.offsetWidth); overs = 1;
 }
 function after() {
@@ -550,8 +552,8 @@ function render() {
   const hi = NOW.h < 5 ? "夜深了" : NOW.h < 11 ? "早上好" : NOW.h < 13 ? "中午好" : NOW.h < 18 ? "下午好" : "晚上好";
   const g = D.topics.reduce((a, t) => (a[GROUP(t)] = (a[GROUP(t)] || 0) + 1, a), {});
   $("over").innerHTML = `
-    <div class="tools"><button id="back" hidden>回到现在</button><button data-to="ms">稿件</button><button data-to="tp">选题</button><button data-to="dt">数据</button><button id="lock">锁上</button></div>
-    <div class="say fade"><p class="hi">${hi}，今天是第 ${n0} 天${now}。</p><h1><span>${esc(lead.name)}，</span><span>${left > 0 ? `离山顶还有${num(left)}步` : "已经到山顶"}</span></h1>
+    <p class="brand">顶峰见<span lang="en">See You at the Top</span></p><div class="tools"><button id="back" hidden>回到现在</button><button data-to="ms">稿件</button><button data-to="tp">选题</button><button data-to="dt">数据</button><button id="lock">锁上</button></div>
+    <div class="say fade"><p class="hi">${hi}，今天是第 ${n0} 天${now}。</p><h1><span>${esc(lead.name)}，</span><span>${left > 0 ? `离顶峰还有${num(left)}步` : "已经到顶峰"}</span></h1>
       ${dd >= 0 ? `<p class="due">${dd ? `<b>${dd}</b>天后投稿，${cd(lead.due)}` : `<b>今天</b>投稿`}</p>` : ""}
       <p class="sum">${D.topics.length} 个问题上过山，${g["写成稿件"]} 条路走成了稿件，${g["在做"] || 0} 条还在走。${mt ? '<span class="n">灯亮着的地方，是每个问题停下来的地方。</span><span class="dy">路尽头的圆点，是每个问题停下来的地方。</span>' : ""}</p></div>
     <div class="play fade"><button class="btn" id="pl"></button><div class="bars" id="bars">${DAYS.map(d => `<i style="height:${Math.max(3, 100 * d.c / mx)}%"></i>`).join("")}<input type="range" id="scrub" min="0" max="${END}" step="0.02" value="${END}" aria-label="拖动日期"></div><div class="now"><b id="day"></b><span id="cnt"></span></div></div>`;
@@ -564,7 +566,7 @@ function render() {
     <div class="stones"><div><div id="field"></div><div class="tbl" id="tbl" hidden></div><div class="key"><span><i class="m"></i>写成稿件</span><span><i class="run"></i>在做</span><span><i class="hold"></i>暂停</span><span><i></i>已归档</span><span id="hits"></span></div></div><aside id="one" aria-live="polite"></aside></div></div></section>
   <section class="sec pad" id="dt" style="padding-top:0"><div class="in">${dataHTML()}</div></section>
   <section class="sec pad end"><div class="in rows"><div><h2>从 ${cd(DAYS[0].k)}走到今天，${END} 天</h2><p class="lead" style="color:#d2e6ef">${D.logs} 份研究记录，${DAYS.reduce((a, d) => a + d.c, 0)} 次提交，${D.merged} 个 PR 已合并。山上飘的雪，一片是一次提交。</p><button class="go" id="again">再走一遍</button>
-    <small>数据截至 ${esc(D.asof)}（伦敦时间），每天早晚各更新一次。链接都指向你的私有仓库，要登录 GitHub 才能打开。选题停下的原因是按日志归类的。${A("打开仓库里的看板", D.repo)}</small></div>
+    <small>数据截至 ${esc(D.asof)}（伦敦时间），每天早晚各更新一次。链接都指向你的私有仓库，要登录 GitHub 才能打开。选题停下的原因是按日志归类的。${A("打开仓库里的看板", D.repo)}</small><p class="bye">顶峰见<span lang="en">See You at the Top</span></p></div>
     <div><h3 style="font-size:24px">还开着的 PR</h3><ul>${D.prs.map(p => `<li>${A("#" + p.n, p.url)}<div>${esc(p.title)}</div><span>${p.draft ? "草稿" : "等合并"}</span></li>`).join("")}</ul></div></div><div class="ridge"><p id="rt">山脊的高低是每天的提交数，划过去看那一天。</p><svg id="range" width="100%" aria-hidden="true"></svg></div></section>`;
   $("lock").onclick = () => location.reload(); $("back").onclick = () => { setHour(london().h); $("back").hidden = true; };
   document.querySelectorAll("[data-to]").forEach(b => b.onclick = () => $(b.dataset.to).scrollIntoView());
